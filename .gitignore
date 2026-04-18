@@ -1,0 +1,306 @@
+# SecureStyle AI - Git Ignore File
+# Prevents sensitive and large files from being committed to version control
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+.env/
+.virtualenv/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# YOLOv8 and Model Files
+*.pt
+*.pth
+*.onnx
+*.trt
+*.engine
+runs/
+wandb/
+mlruns/
+
+# Data and Dataset Files
+data/
+datasets/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+*.tar.gz
+
+# Training Results and Logs
+results/
+logs/
+*.log
+*.csv
+*.yaml
+*.yml
+!requirements.txt
+!*.yaml
+!*.yml
+
+# Security and Keys
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+SECURESTYLE_KEY*
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# Cache
+.cache/
+*.cache
+
+# Local Configuration
+config.local.py
+settings.local.py
+
+# Test Results
+test_results/
+*.test
+
+# Documentation Build
+docs/_build/
+site/
+
+# Package Files
+*.egg
+*.egg-info
+dist/
+build/
+eggs/
+.eggs/
+sdist/
+wheels/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# celery beat schedule file
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
+#  be added to the global gitignore or merged into this project gitignore.  For a PyCharm
+#  project, it is recommended to include the following files in version control:
+#  - .idea/modules.xml
+#  - .idea/*.iml
+#  - .idea/misc.xml
+#  - .idea/vcs.xml
+
+# SecureStyle AI Specific
+# Training checkpoints and intermediate models
+checkpoints/
+intermediate_models/
+temp_models/
+
+# User data and uploads
+uploads/
+user_data/
+private_data/
+
+# Encrypted data files (contain sensitive information)
+*.encrypted
+*.enc
+
+# Model evaluation results
+evaluation_results/
+val_results/
+test_results/
+
+# Configuration files with secrets
+config/secrets.yaml
+config/private.yaml
+
+# Local development files
+local/
+dev/
+staging/
+
+# Performance profiling
+*.prof
+*.profile
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Large binary files
+*.bin
+*.dat
+*.raw
+
+# Temporary model exports
+model_exports/
+temp_exports/
+
+# Cloud credentials
+.aws/
+.gcp/
+.azure/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+Clothing-Detection-5/
+yolov8n.pt
